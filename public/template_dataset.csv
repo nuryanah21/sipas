@@ -1,0 +1,7 @@
+
+nama_lokasi,wilayah,jenis_sampah,latitude,longitude,volume_sampah,tanggal_pengamatan
+TPS Simulasi Kebayoran,Jakarta Selatan,Organik,-6.2500000,106.8000000,300,2026-12-01
+TPS Simulasi Tebet,Jakarta Selatan,Anorganik,-6.2200000,106.8500000,150,2026-12-01
+TPS Simulasi Cilandak,Jakarta Selatan,Organik,-6.2900000,106.8100000,450,2026-12-01
+TPS Simulasi Pancoran,Jakarta Selatan,Anorganik,-6.2600000,106.8400000,220,2026-12-01
+TPS Simulasi Pasar Minggu,Jakarta Selatan,Organik,-6.3000000,106.8300000,500,2026-12-01
